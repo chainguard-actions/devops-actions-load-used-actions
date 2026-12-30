@@ -1,6 +1,16 @@
 {
   "owner": "devops-actions",
   "repo": "load-used-actions",
-  "version": "",
-  "url": "https://github.com/devops-actions/load-used-actions"
+  "version": "v3.0.1",
+  "commit_sha": "f3f0343ba3667f623a31820c50dae0cdc4dc3961",
+  "url": "https://github.com/devops-actions/load-used-actions",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/devops-actions/load-used-actions/v3.0.1/sha256-cf8f6cbeb0772239efaf7567d42c128adb93ff2e4b71c8564c1ad5d3234f8342.tar.gz",
+    "sha256": "cf8f6cbeb0772239efaf7567d42c128adb93ff2e4b71c8564c1ad5d3234f8342",
+    "size_bytes": 685789
+  }
 }
